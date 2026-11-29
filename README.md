@@ -1,7 +1,5 @@
 # NextRole - AI-Powered Student Opportunity Platform
 
-![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
-
 A modern, production‑ready platform for discovering genuine and active student opportunities including internships, hackathons, coding contests, graduate programs, and hiring challenges.
 
 ## 📦 Installation
