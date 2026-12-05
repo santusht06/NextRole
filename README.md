@@ -210,6 +210,8 @@ The database schema includes:
 - **embeddings**: Vector embeddings for semantic search
 - **scrape_logs**: Scraping history and logs
 
+pgvector is automatically created and indexes are set up for optimal performance.
+
 ## 📚 API Documentation
 
 ### Base URL
