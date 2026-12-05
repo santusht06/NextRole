@@ -104,6 +104,8 @@ NextRole/
 ├── database/              # Database setup
 │   └── init.sql          # Schema initialization
 │
+├── docker/               # Docker configuration
+│   ├── Dockerfile.backend
 │   ├── Dockerfile.frontend
 │   ├── docker-compose.yml
 │   └── nginx.conf
@@ -207,8 +209,6 @@ The database schema includes:
 - **saved_opportunities**: Bookmarked opportunities
 - **embeddings**: Vector embeddings for semantic search
 - **scrape_logs**: Scraping history and logs
-
-pgvector is automatically created and indexes are set up for optimal performance.
 
 ## 📚 API Documentation
 
